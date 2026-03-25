@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1774459213770",
+    "name": "Raj Kumar",
+    "email": "raj@schemes.in",
+    "password": "$2a$12$EFFTgPrswZ2lLrxlqmzarefc/MC/BB.v3Kem7r88fgQzA6oa9AUI2",
+    "state": "Maharashtra"
+  },
+  {
+    "id": "1774460750670",
+    "name": "Nishant Yadav ",
+    "email": "ny481461@gmail.com",
+    "password": "$2a$12$R86zZoZwB8IWiNIPT0sAM.O3HH5q2kX9IqDziGRUqgy37j5nCbd1e",
+    "state": "Meghalaya"
+  },
+  {
+    "id": "1774461740306",
+    "name": "Nishant Yadav ",
+    "email": "ny48461@gmail.com",
+    "password": "$2a$12$YQHCuBo4ADcPBpiz9Qnvq.gpVHZ2mn/uI3jYALUTD5OGmgs.aL/M6",
+    "state": "Rajasthan"
+  }
+]
